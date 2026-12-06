@@ -1,5 +1,5 @@
 #include<stdio.h>
-int add(){
+void add(){
     float i,n,num,sum = 0.0;
     printf("enter the number of numbers you want to add : ");
     scanf("%f",&i);
@@ -10,7 +10,7 @@ int add(){
     }
     printf("the sum of numbers is : %f",sum);
 }
-int subtract(){
+void subtract(){
     float a , b , sub;
     printf("\nenter the number as Minued : ");
     scanf("%f",&a);
@@ -19,7 +19,7 @@ int subtract(){
     sub = a - b;
     printf("the difference of the two number is : %f", sub);
 }
-int multiplication(){
+void multiplication(){
     float i,n,num,product = 1;
     printf("\nenter the number of numbers you want to multiply : ");
     scanf("%f",&i);
@@ -30,7 +30,7 @@ int multiplication(){
     }
     printf("the sum of numbers is : %f",product);
 }
-int division(){
+void division(){
     float a , b , quo;
     printf("\nenter the number as dividend : ");
     scanf("%f",&a);
@@ -39,7 +39,7 @@ int division(){
     quo = a / b;
     printf("the quotient of the two number is : %f", quo);
 }
-int factorial(){
+void factorial(){
     int n, fact = 1;
     printf("enter the number : ");
     scanf("%d", &n);
@@ -48,7 +48,7 @@ int factorial(){
     }
     printf("the factorial of number is : %d" ,fact);
 }
-int power(){
+void power(){
     int i ,n, power = 1;
     printf("enter the number as base : ");
     scanf("%d",&i);
@@ -68,7 +68,7 @@ int main(){
          add();
          break;
          case '-':
-         subtract;
+         subtract();
          break;
          case '*':
          multiplication();
